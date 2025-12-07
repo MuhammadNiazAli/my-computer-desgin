@@ -1,0 +1,2199 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+html,body{
+    width: 100%;
+    height: 100vh;
+    overflow-x: hidden;
+    background-color: #313131;
+    position: relative;
+}
+
+
+/* <!-- ======Screen/LCD/====== --> */
+.Screen__LCD{
+width: 500px;
+height: 270px;
+border: 3px solid #212121;
+background: linear-gradient(#313131,#212121);
+margin-top: 100px;
+margin-left: 50px;
+position: relative;
+}
+
+.Screen__LCD__grip-stand{
+    width: 40px;
+    height: 40px;
+    border: 3px solid #212121;
+    background: linear-gradient(#313131,#212121);
+    margin-left: 280px;
+}
+
+.Screen__LCD__buttons-container{
+    width: 500px;
+    height: 10px;
+    border: 2px solid #313131;
+    background: linear-gradient(#313131,#212121);
+    margin-left: 50px;
+    margin-top: -50px;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    gap: 5px;
+    position: relative;
+}
+
+.LCD__btn1{
+    padding: 2px 2px;
+    font-size: 1px;
+    background-color: #212121;
+    border-radius: 50%;
+    color: white;
+    cursor: pointer;
+    z-index: 1000;
+}
+.LCD__btn2{
+    padding: 2px 2px;
+    font-size: 1px;
+    background-color: #212121;
+    border-radius: 50%;
+    color: white;
+    cursor: pointer;
+    z-index: 1000;
+}
+.LCD__btn3{
+    padding: 2px 2px;
+    font-size: 1px;
+    background-color: #212121;
+    border-radius: 50%;
+    color: white;
+    cursor: pointer;
+    z-index: 1000;
+}
+.LCD__btn4{
+    padding: 2px 2px;
+    font-size: 1px;
+    background-color: #212121;
+    border-radius: 50%;
+    color: white;
+    cursor: pointer;
+    z-index: 1000;
+}
+.LCD__btn5{
+    padding: 2px 2px;
+    font-size: 1px;
+    background-color: #212121;
+    border-radius: 50%;
+    color: white;
+    cursor: pointer;
+    z-index: 1000;
+}
+
+.Screen__LCD-feet__one{
+    width: 30px;
+    height: 80px;
+    border: 3px solid #212121;
+    background: linear-gradient(#313131,#212121);
+    margin-left: 325px;
+    margin-top: 18px;
+    transform: rotate(-80deg);
+    border-top: 0;
+}
+
+.Screen__LCD-feet__two{
+    width: 30px;
+    height: 80px;
+    border: 3px solid #212121;
+    background: linear-gradient(#313131,#212121);
+    transform: rotate(80deg);
+    margin-left: 245px;
+    margin-top: -80px;
+    border-top: 0;
+}
+/* <!-- ======Screen/LCD/====== --> */
+
+/* ======CPU====== */
+.CPU{
+    width: 210px;
+    height: 400px;
+    border: 3px solid #212121;
+    background: linear-gradient(#313131,#212121);
+    margin-left: 650px;
+    margin-top: -430px;
+    border-radius: 10px;
+}
+
+.DVD__room{
+width: 180px;
+height: 30px;
+background: linear-gradient(#212121,#313131);
+border: 1px solid #212121;
+margin-top: 10px;
+margin-left: 12.5px;
+border-radius: 5px;
+position: relative;
+}
+
+.CD__ROOM__light{
+    width: 3px;
+    height: 3px;
+    background-color:#212121;
+    margin-top: 30px;
+    margin-left: 10px;
+}
+
+.DVD__room_ButtonBtn{
+    width: 25px;
+    height: 5px;
+    background-color: #212121;
+    cursor: pointer;
+    margin-left: 150px;
+    margin-top: -2.5px;
+    position: absolute;
+}
+
+.CPU__USB__speaker{
+    width: 60px;
+    height: 90px;
+    border-radius: 10px;
+    background: linear-gradient(#212121,#313131);
+    border: 1px solid #212121;
+    margin-top: 50px;
+    margin-left: 70px;
+}
+
+.USB1{
+width: 25px;
+height: 10px;
+background: linear-gradient(#313131,#333333);
+border: 1px solid #212121;
+border-radius: 2px;
+margin-left: 15px;
+margin-top: 10px;
+}
+
+.USB2{
+    width: 10px;
+    height: 10px;
+    background: linear-gradient(#313131,#333333);
+    border: 1px solid #212121;
+    border-radius: 50%;
+    margin-left: 23px;
+    margin-top: 10px;
+}
+
+.ON__OFF{
+    padding: 8px 8px;
+    border-radius: 100%;
+    font-size: 10px;
+    background: linear-gradient(#212121,#313131);
+    color: white;
+    margin-left: 85px;
+    margin-top: 50px;
+    cursor: pointer;
+}
+/* ======CPU====== */
+
+/* ======KEYbord====== */
+.KEY__bord{
+width: 500px;
+height: 125px;
+border: 3px solid #212121;
+background: linear-gradient(#313131,#212121);
+margin-top: 50px;
+margin-left: 30px;
+}
+
+.KEY__bord-lights-container{
+    width: 100px;
+    height: 10px;
+    border: 2px solid #212121;
+    margin-top: 40px;
+    margin-left: 430px;
+    border-radius: 5px 5px 0 0 ;
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.light__one{
+    width: 3px;
+    height: 3px;
+    background-color: #212121;
+    border-radius: 50%;
+}
+.light__two{
+    width: 3px;
+    height: 3px;
+    background-color: #212121;
+    border-radius: 50%;
+}
+.light__three{
+    width: 3px;
+    height: 3px;
+    background-color: #212121;
+    border-radius: 50%;
+}
+
+
+
+/* Line one buttons  */
+.KeyBoard__btn1{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.Lineone__some-distance-btns{
+    width: 450px;
+    height: 10px;
+    margin-left: 30px;
+    margin-top: -13px;
+    display: flex;
+    align-items: center;
+}
+
+.KeyBoard__btn1__F1{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+}
+
+.KeyBoard__btn1__F2{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+}
+
+.KeyBoard__btn1__F3{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+}
+
+.KeyBoard__btn1__F4{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+}
+
+.KeyBoard__btn1__F5{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+}
+
+.KeyBoard__btn1__F6{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+}
+
+.KeyBoard__btn1__F7{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+}
+
+.KeyBoard__btn1__F8{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+}
+
+.KeyBoard__btn1__F9{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+}
+
+.KeyBoard__btn1__F10{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+}
+
+.KeyBoard__btn1__F11{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+}
+
+.KeyBoard__btn1__F12{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+}
+
+.three-diffrent__bTns{
+    display: flex;
+    align-items: center;
+    gap: 1px;
+}
+
+.KeyBoard__Diffrent-bTns1{
+    padding: 3.5px 3.5px;
+    font-size: 3px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    width: 20px;
+    margin-top: -2px;
+}
+
+.KeyBoard__Diffrent-bTns2{
+    padding: 3.5px 3.5px;
+    font-size: 3px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    width: 20px;
+    margin-top: -2px;
+}
+
+.KeyBoard__Diffrent-bTns3{
+    padding: 3.5px 3.5px;
+    font-size: 3px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    width: 20px;
+    margin-top: -2px;
+}
+
+/* Line two buttons  */
+.KeyBoard__btn__linetwo{
+    gap: 1px;
+}
+
+.KeyBoard__line2__BTn1{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.KeyBoard__line2__BTn2{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.KeyBoard__line2__BTn3{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.KeyBoard__line2__BTn4{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.KeyBoard__line2__BTn5{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.KeyBoard__line2__BTn6{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.KeyBoard__line2__BTn7{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.KeyBoard__line2__BTn8{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.KeyBoard__line2__BTn9{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.KeyBoard__line2__BTn10{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.KeyBoard__line2__BTn11{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.KeyBoard__line2__BTn12{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.KeyBoard__line2__BTn13{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.KeyBoard__line2__BTn14{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+/* Line three buttons  */
+.KeyBoard__btn__linethree{
+    gap: 1px;
+}
+
+.KeyBoard__line3__BTNs1{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.KeyBoard__line3__BTNs2{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.KeyBoard__line3__BTNs3{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.KeyBoard__line3__BTNs4{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.KeyBoard__line3__BTNs5{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.KeyBoard__line3__BTNs6{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.KeyBoard__line3__BTNs7{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.KeyBoard__line3__BTNs8{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.KeyBoard__line3__BTNs9{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.KeyBoard__line3__BTNs10{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.KeyBoard__line3__BTNs11{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.KeyBoard__line3__BTNs12{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.KeyBoard__line3__BTNs13{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.KeyBoard__line3__BTNs14{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+/* Line four buttons  */
+.KeyBoard__btn__linefour{
+    gap: 1px;
+}
+
+.KeyBoard__line4__BTNE1{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.KeyBoard__line4__BTNE2{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.KeyBoard__line4__BTNE3{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.KeyBoard__line4__BTNE4{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.KeyBoard__line4__BTNE5{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.KeyBoard__line4__BTNE6{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.KeyBoard__line4__BTNE7{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.KeyBoard__line4__BTNE8{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.KeyBoard__line4__BTNE9{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.KeyBoard__line4__BTNE10{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.KeyBoard__line4__BTNE11{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.KeyBoard__line4__BTNE12{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.KeyBoard__line4__BTNE13{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+/* Line five buttons  */
+.KeyBoard__btn__linefive{
+    gap: 1px;
+}
+
+.KeyBoard__line5__btne1{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.KeyBoard__line5__btne2{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.KeyBoard__line5__btne3{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.KeyBoard__line5__btne4{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.KeyBoard__line5__btne5{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.KeyBoard__line5__btne6{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.KeyBoard__line5__btne7{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.KeyBoard__line5__btne8{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.KeyBoard__line5__btne9{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.KeyBoard__line5__btne10{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.KeyBoard__line5__btne11{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.KeyBoard__line5__btne12{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+/* Line six buttons  */
+.KeyBoard__btn__linesix{
+    gap: 1px;
+}
+
+.KeyBoard__line6__B1{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.seventeen__button__group__container{
+    width: 100px;
+    height: 100px;
+    margin-top: -110px;
+    margin-left: 390px;
+}
+
+.Seventeen__line1__BT1{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.Seventeen__line1__BT2{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.Seventeen__line1__BT3{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.Seventeen__line1__BT4{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.Seventeen__line2__BT5{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.Seventeen__line2__BT6{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.Seventeen__line2__BT7{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.Seventeen__line2__BT8{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.Seventeen__line3__BT9{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.Seventeen__line3__BT10{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.Seventeen__line3__BT11{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.Seventeen__line3__BT12{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.Four__button__updownRL__container{
+    width: 50px;
+    height: 50px;
+    margin-top: -50px;
+    margin-left: 330px;
+}
+
+.UP{
+    padding: 3.5px 3.5px;
+    font-size: 5px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px; 
+}
+.RT{
+    padding: 3.5px 3px;
+    font-size: 4px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px; 
+}
+.DN{
+    padding: 3.5px 3px;
+    font-size: 4px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;  
+}
+.LT{
+    padding: 3.5px 3px;
+    font-size: 4px;
+    margin-left: 5px;
+    color: white;
+    background-color: #212121;
+    cursor: pointer;
+    margin-top: 5px;  
+}
+
+.line1__up{
+width: 50px;
+margin-top: 10px;
+margin-left: 12.5px;
+}
+
+.line2-others{
+    width: 100px;
+    gap: 0;
+    margin-left: -8px;
+    margin-top: -0.5px;
+}
+/* ======KEYbord====== */
+
+/* ======Mouse===== */
+
+.MOU__SE{
+width: 80px;
+height: 100px;
+border-radius: 50%;
+border: 2px solid #212121;
+background: linear-gradient(#313131,#212121);
+margin-left: 630px;
+margin-top: -90px;
+transform: rotate(-10deg);
+}
+
+.LEFT__Mouse-btn{
+    padding: 18px 18px;
+    margin-top: -1px;
+    transform: rotate(-1deg);
+    border-radius: 100px 0 0 0 ;
+    cursor: pointer;
+    transition: 0.15s;
+    background: linear-gradient(#333333,#313131);
+}
+.LEFT__Mouse-btn:hover{
+    background: linear-gradient(#313131,#333333);
+}
+
+.RIGHT__Mouse-btn{
+    padding: 18px 18px;
+    margin-top: -2px;
+    transform: rotate(-91deg);
+    border-radius: 0 0 100px 0  ;
+    cursor: pointer;
+    transition: 0.15s;
+    background: linear-gradient(#333333,#313131);
+    margin-left: 1px;
+    position: absolute;
+}
+.RIGHT__Mouse-btn:hover{
+    background: linear-gradient(#313131,#333333);
+}
+
+/* ======Mouse===== */
+
+.wirse1{
+    width: 3px;
+    height: 100px;
+    position: absolute;
+    background: linear-gradient(#212121,#000000,#313131);
+    margin-top: 350px;
+    margin-left: 400px;
+    transform: rotate(-45deg);
+}
+.wirse2{
+    width: 3px;
+    height: 100px;
+    position: absolute;
+    background: linear-gradient(#212121,#000000,#313131);
+    margin-top: 385px;
+    margin-left: 474px;
+    transform: rotate(-80deg);
+}
+
+.wirse3{
+    width: 3px;
+    height: 100px;
+    position: absolute;
+    background: linear-gradient(#212121,#000000,#313131);
+    margin-top: 370px;
+    margin-left: 562px;
+    transform: rotate(-120deg);
+}
+
+.wirse4{
+    width: 3px;
+    height: 75px;
+    position: absolute;
+    background: linear-gradient(#212121,#000000,#313131);
+    margin-top: 350px;
+    margin-left: 620px;
+    transform: rotate(-120deg);
+}
+
+.wirse5{
+    width: 3px;
+    height: 100px;
+    position: absolute;
+    background: linear-gradient(#212121,#000000,#313131);
+    margin-top: 350px;
+    margin-left: 250px;
+    transform: rotate(-45deg);
+}
+
+.wirse6{
+    width: 3px;
+    height: 100px;
+    position: absolute;
+    background: linear-gradient(#212121,#000000,#313131);
+    margin-top: 360px;
+    margin-left: 350px;
+    transform: rotate(-100deg);
+}
+
+.wirse7{
+    width: 3px;
+    height: 150px;
+    position: absolute;
+    background: linear-gradient(#212121,#000000,#313131);
+    margin-top: 318px;
+    margin-left: 450px;
+    transform: rotate(-100deg);
+}
+
+.wirse8{
+    width: 3px;
+    height: 200px;
+    position: absolute;
+    background: linear-gradient(#212121,#000000,#313131);
+    margin-top: 275px;
+    margin-left: 550px;
+    transform: rotate(-100deg);
+}
+
+.wirse9{
+    width: 3px;
+    height: 100px;
+    position: absolute;
+    background: linear-gradient(#212121,#000000,#313131);
+    margin-top: 400px;
+    margin-left: 460px;
+    transform: rotate(48deg);
+}
+
+.wirse10{
+    width: 3px;
+    height: 150px;
+    position: absolute;
+    background: linear-gradient(#212121,#000000,#313131);
+    margin-top: 325px;
+    margin-left: 530px;
+    transform: rotate(60deg);
+}
+
+.wirse11{
+    width: 3px;
+    height: 150px;
+    position: absolute;
+    background: linear-gradient(#212121,#000000,#313131);
+    margin-top: 400px;
+    margin-left: 640px;
+    transform: rotate(-20deg);
+}
+
+.wirse12{
+    width: 3px;
+    height: 55px;
+    position: absolute;
+    background: linear-gradient(#212121,#000000,#313131);
+    margin-top: 360px;
+    margin-left: 630px;
+    transform: rotate(40deg);
+}
+
+.switure{
+    width: 100px;
+    height: 20px;
+    background: linear-gradient(#212121,#313131);
+    border: 1px solid #000000;
+    border-radius:  0 0 5px 5px ;
+    position: absolute;
+    margin-top: 600px;
+    margin-left: 950px;
+}
+
+.On__wirser1{
+    width: 3px;
+    height: 100px;
+    position: absolute;
+    background: linear-gradient(#212121,#000000,#313131);
+    margin-top: 480px;
+    margin-left: 970px;
+}
+.On__wirser2{
+    width: 3px;
+    height: 100px;
+    position: absolute;
+    background: linear-gradient(#212121,#000000,#313131);
+    margin-top: 480px;
+    margin-left: 1020px;
+}
+
+.On__wirse-contected__back1{
+    width: 3px;
+    height: 170px;
+    position: absolute;
+    background: linear-gradient(#212121,#000000,#313131);
+    margin-top: 345px;
+    margin-left: 918px;
+    transform: rotate(-45deg);
+}
+
+.On__wirse-contected__back2{
+    width: 3px;
+    height: 230px;
+    position: absolute;
+    background: linear-gradient(#212121,#000000,#313131);
+    margin-top: 290px;
+    margin-left: 940px;
+    transform: rotate(-45deg);
+}
+
+.switch__plug__PC{
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    background: linear-gradient(#212121,#333333);
+    border: 1px solid #000000;
+    margin-left: 964px;
+    margin-top: 570px;
+    border-radius: 10px 10px 0 0;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.switch__plug__PC:hover{
+    background: linear-gradient(#333333,#212121);
+    border: 1px solid #111111;
+    transform: scale(1.1);
+}
+
+.switch__plug__CPU{
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    background: linear-gradient(#212121,#333333);
+    border: 1px solid #000000;
+    margin-left: 1014px;
+    margin-top: 570px;
+    border-radius: 10px 10px 0 0;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.switch__plug__CPU:hover{
+    background: linear-gradient(#333333,#212121);
+    border: 1px solid #111111;
+    transform: scale(1.1);
+}
+
+.Scroller{
+    width: 12px;
+    height: 25px;
+    position: absolute;
+    background: linear-gradient(#212121,#ffffff);
+    border: 1px solid #212121;
+    margin-left: 33px;
+    border-radius: 100%;
+    transform: rotate(-1deg);
+    overflow: auto auto;
+}
+
+.First__time__Squre{
+    width: 100px;
+    height: 100px;
+    margin-top: 130px;
+    margin-left: 20px;
+    visibility: hidden;
+    position: absolute;
+}
+
+.First__box1{
+    width: 45px;
+    height: 45px;
+    background: linear-gradient(red,brown);
+    border-radius: 5px 0 0 0;
+    box-shadow: 0 0 100px rgba(255, 0, 0, 0.527);
+}
+.First__box2{
+    width: 45px;
+    height: 45px;
+    background: linear-gradient(yellow,orange);
+    margin-left: 45px;
+    margin-top: -45px;
+    border-radius: 0 5px 0 0;
+    box-shadow: 0 0 100px rgba(255, 251, 0, 0.527);
+}
+.First__box3{
+    width: 45px;
+    height: 45px;
+    background: linear-gradient(greenyellow,green);
+    border-radius: 0 0 0 5px;
+    box-shadow: 0 0 100px rgba(115, 255, 0, 0.527);
+}
+.First__box4{
+    width: 45px;
+    height: 45px;
+    background: linear-gradient(dodgerblue,blue);
+    margin-left: 45px;
+    margin-top: -45px;
+    border-radius: 0 0 5px 0 ;
+    box-shadow: 0 0 100px rgba(0, 119, 255, 0.527);
+}
+
+.loding__step{
+    width: 100%;
+    height: 100%;
+    background-color: #123456;   
+    box-shadow: 0 0 50px hsla(194, 100%, 85%, 0.096);
+    visibility: hidden;
+}
+
+.loding__name{
+    color: white;
+    padding-top: 100px;
+    padding-left: 100px;
+}
+.Lod{
+    color: white;
+    padding-left: 200px;
+    margin-top: -25px;
+}
+
+.Win__name{
+    color: white;
+    font-size: 8px;
+    margin-top: 110px;
+    margin-left: 50px;
+}
+
+.wait{
+    position: absolute;
+    color: white;
+    margin-top: 50px;
+    margin-left: 230px;
+}
+
+.password__step{
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to left,#79bafa,#195592);
+    box-shadow: 0 0 50px rgba(255, 255, 255, 0.096);
+position: absolute;
+visibility: hidden;
+}
+
+.admin{
+    margin-left: 223px;
+    margin-top: 20px;
+    border: 1px solid #195592;
+    border-radius: 100%;
+    box-shadow: 0 0 100px rgba(255, 255, 255, 0.541);
+    
+}
+
+.admin__name{
+    color: white;
+    margin-left: 173px;
+    margin-top: 10px;
+}
+
+#Pass{
+    margin-left: 150px;
+    margin-top: 20px;
+    font-size: 10px;
+    border: 0;
+}
+#Pass:focus{
+    outline: 0;
+}
+
+.Sub__pass{
+    border: 1px solid #123456;
+    background-color:#195592;
+    color: white;
+    font-size: 10px;
+    cursor: pointer;
+}
+
+.hint{
+    color: white;
+    margin-top: 30px;
+    margin-left: 130px;
+    cursor: pointer;
+}
+
+.hint:hover{
+    color: #ff9900;
+}
+
+.show{
+    color: white;
+    font-size: 10px;
+    margin-left: 200px;
+    margin-top: -15px;
+    visibility: hidden;
+    width: 10px;
+    
+}
+
+.Desktop__step{
+    background-color: rgb(171, 230, 253);
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    visibility: hidden;
+}
+
+.desk__top__foot{
+    width: 100%;
+    height: 20px;
+    position: absolute;
+    background-color: #212121;
+    margin-top: 238px;
+    position: relative;
+}
+
+.Con__top__foot{
+    width: 100%;
+    height: 20px;
+    position: absolute;
+    background-color: #212121;
+    margin-top: 238px;
+    position: relative;
+}
+
+.window-icon{
+    position: absolute;
+    object-fit: cover;
+    margin-top: 1px;
+    margin-left: 5px;
+    cursor: pointer;
+}
+
+.window-icon:hover{
+    transform: scale(1.1);
+}
+
+.window-icon2{
+    position: absolute;
+    object-fit: cover;
+    margin-top: 1px;
+    margin-left: 5px;
+    cursor: pointer;
+}
+
+.disktop__search{
+    font-size: 10px;
+    margin-left: 30px;
+    margin-top: -2px;
+}
+.disktop__search:focus{
+    outline: 0;
+}
+
+.time{
+    color: white;
+    font-size: 5px;
+    margin-left: 450px;
+    margin-top: -15px;
+}
+.date{
+    color: white;
+    font-size: 5px;
+    margin-left: 450px;
+    margin-top: 1px;
+}
+
+.win__menu{
+    width: 90px;
+    height: 150px;
+    margin-top: 90px;
+    background-color: #00000088;
+    position: absolute;
+    visibility: hidden;
+}
+
+
+.win__menu2{
+    width: 90px;
+    height: 150px;
+    margin-top: 90px;
+    background-color: #00000088;
+    position: absolute;
+    visibility: hidden;
+}
+
+.pc__icon{
+    position: absolute;
+    object-fit: cover;
+    margin-top: 60px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.pc__icon:hover{
+    transform: scale(1.1);
+}
+
+.pc__name{
+    position: absolute;
+    font-size: 10px;
+    margin-top: 90px;
+    margin-left: 5px;
+}
+
+
+.computer__ons{
+    background-color: white;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    visibility: hidden;
+}
+
+
+.Local__C{
+    margin-left: 100px;
+    margin-top: 100px;
+    width: 100px;
+    position: absolute;
+}
+
+.LocalE{
+    margin-left: 220px;
+    margin-top: 100px;
+    width: 100px;
+    position: absolute;
+}
+
+.LocalF{
+    margin-left: 340px;
+    margin-top: 100px;
+    width: 100px;
+    position: absolute;
+}
+
+.LocalCName{
+    font-size: 10px;
+    margin-left: 105px;
+    margin-top: 90px;
+    position: absolute;
+}
+
+.LocalCspace{
+    font-size: 8px;
+    margin-left: 102px;
+    margin-top: 115px;
+    position: absolute;
+}
+
+
+.LocalEName{
+    font-size: 10px;
+    margin-left: 225px;
+    margin-top: 90px;
+    position: absolute;
+}
+
+.LocalEspace{
+    font-size: 8px;
+    margin-left: 225px;
+    margin-top: 115px;
+    position: absolute;
+}
+
+.LocalFName{
+    font-size: 10px;
+    margin-left: 345px;
+    margin-top: 90px;
+    position: absolute;
+}
+
+.LocalFspace{
+    font-size: 8px;
+    margin-left: 345px;
+    margin-top: 115px;
+    position: absolute;
+}
+
+.croseing{
+    padding: 1px 5px;
+    font-size: 10px;
+    position: absolute;
+    margin-left: 470px;
+    margin-top: 5px;
+    border: 0;
+    cursor: pointer;
+}
+.croseing:hover{
+    background-color: red;
+    color: white;
+}
+
+.docment__icon{
+    position: absolute;
+    margin-top: 10px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.docment__icon:hover{
+    transform: scale(1.1);
+}
+
+.docment__name{
+    font-size: 10px;
+    position: absolute;
+    margin-top: 40px;
+    margin-left: 10px;
+}
+
+.trash{
+    position: absolute;
+    margin-top: 115px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.trash:hover{
+    transform: scale(1.1);
+}
+
+.trash__name{
+    position: absolute;
+    font-size: 10px;
+    margin-left: 10px;
+    margin-top: 145px;
+}
+
+.network{
+    position: absolute;
+    margin-left: 10px;
+    margin-top: 170px;
+    cursor: pointer;
+}
+
+.network:hover{
+    transform: scale(1.1);
+}
+
+.network__name{
+    position: absolute;
+    font-size: 10px;
+    margin-left: 10px;
+    margin-top: 200px;
+}
+
+.control__panel{
+    position: absolute;
+    margin-left: 60px;
+    margin-top: 170px;
+    cursor: pointer;
+}
+
+.control__panel:hover{
+    transform: scale(1.1);
+}
+
+.controll__name{
+    font-size: 10px;
+    position: absolute;
+    margin-left: 60px;
+    margin-top: 200px;
+}
+
+.my__lience{
+    width: 100%;
+    height: 100%;
+    background-color: rgb(223, 234, 255);
+    position: absolute;
+    overflow: hidden;
+    overflow-y: auto ;
+    visibility: hidden;
+}
+
+.authur__name{
+    font-size: 12px;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+
+.agriment{
+    font-size: 10px;
+    width: 350px;
+    letter-spacing: 1px;
+    line-height: 15px;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+
+.agriment2{
+    font-size: 10px;
+    width: 350px;
+    letter-spacing: 1px;
+    line-height: 15px;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+
+.agri{
+    padding: 1px 5px;
+    font-size: 5px;
+    margin-left:400px;
+    margin-top: -20px;
+    position: absolute;
+    cursor: pointer;
+    background-color: #195592;
+    border: 0;
+    color: white;
+}
+.agri:hover{
+    color: white;
+    background-color: #79bafa;
+}
+
+.polices{
+    color: white;
+    font-size: 10px;
+    margin-left: 170px;
+    margin-top: -13px;
+    position: absolute;
+    z-index: 10;
+    cursor: pointer;
+}
+.polices:hover{
+    transform: scale(1.1);
+}
+
+.speak{
+    position: absolute;
+    border-radius: 100%;
+    margin-left: 265px;
+    margin-top: 3px;
+}
+
+.opener__dvd{
+    width: 100%;
+    height: 100px;
+    background: linear-gradient(#212121,#313131);
+    position: absolute;
+    visibility: hidden;
+    border: 1px solid #212121;
+    border-radius: 0 0 5px 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.round__opener{
+    position: absolute;
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(#313131,#212121);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.trans__round{
+position: absolute;
+width: 30px;
+height: 30px;
+background: linear-gradient(#222222,#252525);
+border-radius: 50%;
+}
+
+.right__painals{
+    width: 80px;
+    height: 260px;
+    padding: 5px 10px;
+    background-color: #000000d8;
+    position: absolute;  
+}
+
+.Com__right__painal__h41{
+    color: white;
+    font-size: 8px;
+    transition: 0.15s;
+    cursor: pointer;
+}
+.Com__right__painal__h41:hover{
+    color: gray;
+    transform: scale(1.06);
+}
+.Com__right__painal__h42{
+    color: white;
+    font-size: 8px;
+    margin-top: 3px;
+    transition: 0.15s;
+    cursor: pointer;
+}
+.Com__right__painal__h42:hover{
+    color: gray;
+    transform: scale(1.06);
+}
+.Com__right__painal__h43{
+    color: white;
+    font-size: 8px;
+    margin-top: 3px;
+    transition: 0.15s;
+    cursor: pointer;
+}
+.Com__right__painal__h43:hover{
+    color: gray;
+    transform: scale(1.06);
+}
+.Com__right__painal__h44{
+    color: white;
+    font-size: 8px;
+    margin-top: 3px;
+    transition: 0.15s;
+    cursor: pointer;
+}
+.Com__right__painal__h44:hover{
+    color: gray;
+    transform: scale(1.06);
+}
+.Com__right__painal__h45{
+    color: white;
+    font-size: 6px;
+    margin-top: 3px;
+    transition: 0.15s;
+    cursor: pointer;
+}
+.Com__right__painal__h45:hover{
+    color: gray;
+    transform: scale(1.06);
+}
+.Com__right__painal__h46{
+    color: white;
+    font-size: 8px;
+    margin-top: 3px;
+    transition: 0.15s;
+    cursor: pointer;
+}
+.Com__right__painal__h46:hover{
+    color: gray;
+    transform: scale(1.06);
+}
+.Com__right__painal__h47{
+    color: white;
+    font-size: 8px;
+    margin-top: 3px;
+    transition: 0.15s;
+    cursor: pointer;
+}
+.Com__right__painal__h47:hover{
+    color: gray;
+    transform: scale(1.06);
+}
+.Com__right__painal__h48{
+    color: white;
+    font-size: 8px;
+    margin-top: 3px;
+    transition: 0.15s;
+    cursor: pointer;
+}
+.Com__right__painal__h48:hover{
+    color: gray;
+    transform: scale(1.06);
+}
+.Com__right__painal__h49{
+    color: white;
+    font-size: 8px;
+    margin-top: 3px;
+    transition: 0.15s;
+    cursor: pointer;
+}
+.Com__right__painal__h49:hover{
+    color: gray;
+    transform: scale(1.06);
+}
+.Com__right__painal__h410{
+    color: white;
+    font-size: 8px;
+    margin-top: 3px;
+    transition: 0.15s;
+    cursor: pointer;
+}
+.Com__right__painal__h410:hover{
+    color: gray;
+    transform: scale(1.06);
+}
+.Com__right__painal__h411{
+    color: white;
+    font-size: 8px;
+    margin-top: 3px;
+    transition: 0.15s;
+    cursor: pointer;
+}
+.Com__right__painal__h411:hover{
+    color: gray;
+    transform: scale(1.06);
+}
+.Com__right__painal__h412{
+    color: white;
+    font-size: 8px;
+    margin-top: 3px;
+    transition: 0.15s;
+    cursor: pointer;
+}
+.Com__right__painal__h412:hover{
+    color: gray;
+    transform: scale(1.06);
+}
+.Com__right__painal__h413{
+    color: white;
+    font-size: 8px;
+    margin-top: 3px;
+    transition: 0.15s;
+    cursor: pointer;
+}
+.Com__right__painal__h413:hover{
+    color: gray;
+    transform: scale(1.06);
+}
+.Com__right__painal__h414{
+    color: white;
+    font-size: 8px;
+    margin-top: 3px;
+    transition: 0.15s;
+    cursor: pointer;
+}
+.Com__right__painal__h414:hover{
+    color: gray;
+    transform: scale(1.06);
+}
+.Com__right__painal__h415{
+    color: white;
+    font-size: 8px;
+    margin-top: 3px;
+    transition: 0.15s;
+    cursor: pointer;
+}
+.Com__right__painal__h415:hover{
+    color: gray;
+    transform: scale(1.06);
+}
+.Com__right__painal__h416{
+    color: white;
+    font-size: 8px;
+    margin-top: 3px;
+    transition: 0.15s;
+    cursor: pointer;
+}
+.Com__right__painal__h416:hover{
+    color: gray;
+    transform: scale(1.06);
+}
+.Com__right__painal__h417{
+    color: white;
+    font-size: 8px;
+    margin-top: 3px;
+    transition: 0.15s;
+    cursor: pointer;
+}
+.Com__right__painal__h417:hover{
+    color: gray;
+    transform: scale(1.06);
+}
+
+.view__time{
+    width: 100%;
+    height: 100%;
+    background-color: #000000;
+    visibility: visible;
+    z-index: 2000;
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.view__name{
+    color: white;
+    visibility: visible;
+}
+
+.golo1{
+    width: 50px;
+    height: 50px;
+    border: 3px solid #ffffff;
+    background-color: transparent;
+    border-radius: 100%;
+    position: absolute;
+    margin-left: -1000px;
+    margin-top: 520px;
+}
+.golo2{
+    width: 50px;
+    height: 50px;
+    border: 3px solid #ffffff;
+    background-color: transparent;
+    border-radius: 100%;
+    position: absolute;
+    margin-left: -1000px;
+    margin-top: 520px;
+}
+.golo3{
+    width: 50px;
+    height: 50px;
+    border: 3px solid #ffffff;
+    background-color: transparent;
+    border-radius: 100%;
+    position: absolute;
+    margin-left: -1000px;
+    margin-top: 520px;
+}
+.golo4{
+    width: 50px;
+    height: 50px;
+    border: 3px solid #ffffff;
+    background-color: transparent;
+    border-radius: 100%;
+    position: absolute;
+    margin-left: -1000px;
+    margin-top: 520px;
+}
+.golo5{
+    width: 50px;
+    height: 50px;
+    border: 3px solid #ffffff;
+    background-color: transparent;
+    border-radius: 100%;
+    position: absolute;
+    margin-left: -1000px;
+    margin-top: 520px;
+}
+
+.view__opens{
+    color: white;
+    font-size: 20px;
+    margin-top: -120px;
+    margin-left: -217px;
+    position: absolute;
+    visibility: hidden;
+}
